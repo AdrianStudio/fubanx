@@ -8,7 +8,7 @@
 
 **An event-driven SRE agent that finds unsolved operations problems, puts a human in front of every risky decision, and ships QA-checked fixes as pull requests.**
 
-> ### See it live at [fubanx.com](https://fubanx.com)
+> ### See it live at [sre.fubanx.com](https://sre.fubanx.com)
 > ### Check out the solutions FUBANX has built: [AdrianStudio/fubanx-solutions](https://github.com/AdrianStudio/fubanx-solutions)
 > Every fix lands there as a reviewed pull request, organized as `<stack>/<category>/<project>/` with the code and a README for each one.
 
@@ -16,7 +16,7 @@
 
 Sysadmins, MSPs and DevOps engineers describe the same operational pain every day on Hacker News and Reddit: a backup that fails silently, a print spooler that needs a restart, a vendor flooding them with CVEs. Most of those threads end without a working script.
 
-FUBANX reads those communities every morning, keeps only the problems that are real, painful and still unsolved, and turns the best ones into small, reviewable automation: a Python script, a PowerShell script or an OpenTofu module. Anyone can also submit a case directly at [fubanx.com](https://fubanx.com).
+FUBANX reads those communities every morning, keeps only the problems that are real, painful and still unsolved, and turns the best ones into small, reviewable automation: a Python script, a PowerShell script or an OpenTofu module. Anyone can also submit a case directly at [sre.fubanx.com](https://sre.fubanx.com).
 
 Generating code with an LLM is easy. Generating code a senior engineer would merge, without letting strangers steer the model or the bill, is the real problem FUBANX solves.
 
@@ -25,7 +25,7 @@ Generating code with an LLM is easy. Generating code a senior engineer would mer
 <img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/78b9f8a4-ca17-43bb-9020-5630a4628c2e" />
 
 
-FUBANX runs on Azure Functions (Python 3.12, Consumption plan), with Storage Queues between every stage and Table Storage as its memory. The infrastructure is provisioned with OpenTofu, and [fubanx.com](https://fubanx.com) runs on Next.js on Vercel.
+FUBANX runs on Azure Functions (Python 3.12, Consumption plan), with Storage Queues between every stage and Table Storage as its memory. The infrastructure is provisioned with OpenTofu, and [fubanx.com](https://sre.fubanx.com) runs on Next.js on Vercel.
 
 | Stage | What happens |
 | --- | --- |
@@ -78,7 +78,7 @@ line 83: untyped `catch { }`; catch a specific exception type or let it raise
 README: `## Usage` must show `iam_persistence_hunter.py`
 ```
 
-The full history of interventions is on the QA Wall at [fubanx.com](https://fubanx.com).
+The full history of interventions is on the QA Wall at [sre.fubanx.com](https://sre.fubanx.com).
 
 ## Models and real costs
 
@@ -106,6 +106,6 @@ Azure Functions · Azure Storage Queues and Tables · OpenTofu · Python 3.12 ·
 
 **Adrián Tamargo**, Cloud & DevOps Engineer, Barcelona
 
-[fubanx.com](https://fubanx.com) · [GitHub](https://github.com/AdrianStudio) · [LinkedIn](https://linkedin.com/in/adrian-tamargo/)
+[sre.fubanx.com](https://sre.fubanx.com) · [GitHub](https://github.com/AdrianStudio) · [LinkedIn](https://linkedin.com/in/adrian-tamargo/)
 
 The engine source is private. This repository documents how FUBANX works; the code it produces is public in [fubanx-solutions](https://github.com/AdrianStudio/fubanx-solutions).
